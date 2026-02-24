@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew build:*)",
+      "Bash(./gradlew dependencies:*)",
+      "Bash(jar tf:*)",
+      "Bash(xargs cat:*)",
+      "Bash(./gradlew compileTestJava:*)"
+    ]
+  }
+}
